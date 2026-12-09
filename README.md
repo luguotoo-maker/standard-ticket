@@ -33,7 +33,7 @@
 
 ### 方式一：绿色版（推荐，不用装 Python）
 
-到 [Releases](../../releases) 下载 `标准影票.zip`，解压后双击 `标准影票.exe`。
+到 [Releases](../../releases) 下载 `standard-ticket-v1.6.1-win64.zip`，解压后双击 `标准影票.exe`。
 内置 Python 3.11 + 离线 OCR 模型，不联网也能跑。
 
 ### 方式二：源码运行
