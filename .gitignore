@@ -1,0 +1,13 @@
+# 运行时与产物，不进仓库
+runtime/
+输出/
+__pycache__/
+*.py[cod]
+settings.json
+_backup/
+_new/
+_nodrop.txt
+
+# 可执行文件走 Release，不提交
+*.exe
+*.zip
