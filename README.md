@@ -44,6 +44,15 @@ python src/kuku_ticket.py "输入目录" -o "输出目录"   # 命令行批处�
 pythonw src/gui.pyw                                  # 图形界面
 ```
 
+### 方式三：手机小程序（体验版）
+
+<img src="assets/miniprogram-qr.png" width="260" alt="标准影票小程序体验版二维码">
+
+微信扫码进入「标准影票」小程序体验版。
+
+> 小程序尚未正式上架，体验版需要先被加为体验成员，否则扫码会提示无权限。
+> 二维码有效期至 2026-12-16，过期后重新生成并替换 `assets/miniprogram-qr.png` 即可。
+
 ## 目录结构
 
 ```
